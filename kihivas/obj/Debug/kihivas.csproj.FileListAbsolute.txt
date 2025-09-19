@@ -1,0 +1,8 @@
+C:\Users\banszki_zsombor\source\repos\kihivas\bin\Debug\kihivas.exe.config
+C:\Users\banszki_zsombor\source\repos\kihivas\bin\Debug\kihivas.exe
+C:\Users\banszki_zsombor\source\repos\kihivas\bin\Debug\kihivas.pdb
+C:\Users\banszki_zsombor\source\repos\kihivas\obj\Debug\kihivas.csproj.AssemblyReference.cache
+C:\Users\banszki_zsombor\source\repos\kihivas\obj\Debug\kihivas.csproj.CoreCompileInputs.cache
+C:\Users\banszki_zsombor\source\repos\kihivas\obj\Debug\kihivas.exe
+C:\Users\banszki_zsombor\source\repos\kihivas\obj\Debug\kihivas.pdb
+C:\Users\banszki_zsombor\source\repos\kihivas\obj\Debug\kihivas.exe.config
